@@ -1,0 +1,49 @@
+#  Tapşırıq 1 
+my_list1 = [5, 2, 9, 1]
+
+my_list1.append(7)       # əlavə edirik
+my_list1.remove(2)       # silirik
+my_list1.sort()          # artan sıra
+
+print("Tapşırıq 1:", my_list1)
+
+
+#  Tapşırıq 2 
+my_list2 = [10, 20, 30, 40]
+
+last_element = my_list2.pop()   # son elementi silib saxlayırıq
+my_list2.reverse()              # tərsinə çeviririk
+
+print("Tapşırıq 2:")
+print("Silinmiş element:", last_element)
+print("Yeni siyahı:", my_list2)
+
+
+#  Tapşırıq 3 
+my_list3 = [1, 2, 3, 4]
+
+copy_list = my_list3.copy()   # kopya
+my_list3.append(5)            # dəyişiklik
+
+print("Tapşırıq 3:")
+print("Orijinal:", my_list3)
+print("Kopya:", copy_list)
+
+
+#  Tapşırıq 4 
+my_list4 = [1, 2, 3, 2, 4, 2]
+
+count = my_list4.count(2)   # sayırıq
+print("Tapşırıq 4: 2 elementi", count, "dəfə var")
+
+my_list4.remove(2)          # ilkini silirik
+print("Yeni siyahı:", my_list4)
+
+
+#  Tapşırıq 5 
+my_list5 = [3, 8, 1]
+
+my_list5.extend([7, 2, 9])   # bir neçə element əlavə
+my_list5.sort(reverse=True)  # azalan sıra
+
+print("Tapşırıq 5:", my_list5)
